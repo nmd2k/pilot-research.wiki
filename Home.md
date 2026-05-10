@@ -47,4 +47,3 @@ flowchart LR
 - [[Skill/Flow-pilot-peer-review]]
 - [[Dashboard-Guide]]
 - [[CLI-and-Operations]]
-- [[GitHub-Wiki-Publishing-Guide]]
