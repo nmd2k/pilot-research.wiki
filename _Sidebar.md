@@ -1,5 +1,3 @@
-## Pilot Research Docs
-
 - [[Home]]
 - [[Architecture-and-How-It-Works]]
 - [[Skills/Overview-and-Flow-Chain]]
@@ -16,7 +14,3 @@
 
 - [[Dashboard-Guide]]
 - [[CLI-and-Operations]]
-
-## Maintenance
-
-- [[GitHub-Wiki-Publishing-Guide]]
